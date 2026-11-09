@@ -1,0 +1,41 @@
+Ten candidate album motifs (all_motifs.wav), start times:
+
+0:00.00  01 Hero's Oath
+           Bb major, 4/4, 96 BPM. Heroic fanfare: a rising fifth in a dotted rhythm, then a turn down the scale. The answer phrase closes with a bVI-bVII-I (Gb-Ab-Bb) cadence.
+           motif: Bb5:1.5 F6:.5 G6:.5 F6 Eb6 D6
+
+0:26.15  02 Moonlit Lullaby
+           Eb major, 3/4, 80 BPM. Gentle and tender: falling third, then a climb up to the octave that settles on the leading tone. Ocarina over harp arpeggios; bells answer in the second half.
+           motif: Bb5:2 G5:1 | Ab5:1 Bb5:1 Eb6:1 | D6:3
+
+0:52.90  03 Whispering Woods
+           F Lydian, 4/4, 108 BPM. Curious and sparkling: the raised fourth (B natural) is the hook, harmonised with the Lydian G/F colour chord. Flute with glockenspiel, pizzicato and harp.
+           motif: F5:.5 A5:.5 B5:1 C6:.5 B5:.5 G5:1
+
+1:17.10  04 Kingdom Hymn
+           D major, 4/4, 66 BPM. Noble and solemn: a stepwise rise 1-2-3 then a gentle fall, like a royal anthem. Horn first, then choir with horns beneath, high strings above.
+           motif: D5:1 E5:1 F#5:2 | A5:1.5 G5:.5 F#5:1 E5:1
+
+1:54.34  05 Wanderer's Road
+           G Mixolydian, 6/8, 100 BPM (dotted quarter). Open-road travelling tune: a skipping rise to the fifth, and the flattened seventh (F natural) gives it a folk lilt. Played twice, second time with oboe harmony.
+           motif: G5:1/3 A5 B5 D6:2/3 B5:1/3
+
+2:19.00  06 Shadow Omen
+           D minor, 4/4, 72 BPM. The villain's shadow: tonic, a semitone below and back, then a tritone leap (D to Ab). Low horns over string tremolo and a timpani heartbeat; choir and high strings answer with a Neapolitan (Eb) turn.
+           motif: D5:2 C#5:1 D5:1 | G#5:3 G5:1
+
+2:53.30  07 Temple of Echoes
+           E Dorian, 4/4, 76 BPM. Ancient and mysterious: up a fifth, step down, then the bright Dorian sixth (C#) before settling. Bells and flute over choir, a low E drone and a long echo.
+           motif: E5:1 B5:1 A5:1.5 C#6:.5 | B5:4
+
+3:26.07  08 Dawnbreak March
+           C major, 4/4, 112 BPM. Triumphant march: dotted step up then a leap to the fifth, sequenced higher; plain diatonic V-I cadences for a parade-ground feel. Trumpet and horns, snare, bass drum.
+           motif: C6:1.5 D6:.5 E6:1 G6:1
+
+3:48.48  09 Lament of the Fallen
+           A minor, 4/4, 58 BPM. Grief and memory: a slow falling line with a sighing appoggiatura (C to B over E), then a yearning rising sixth. Oboe first, strings take over with the oboe beneath.
+           motif: E6:2 D6:1.5 C6:.5 | C6:1 B5:3
+
+4:30.81  10 Skyward Sail
+           A major, 3/4, 138 BPM. Soaring flight: wide leaps (up a fourth, then a fifth) over a waltz pulse. Flute first; strings take the second pass with flute an octave above and a higher climax.
+           motif: E5:1 A5:1 E6:1 | D6:2 C#6:1
